@@ -1,0 +1,7 @@
+// Search
+			NEW_AFFECT_QUEST_START_IDX   = 1000,
+
+// Add above
+#if defined(__BL_OFFICIAL_LOOT_FILTER__) && defined(ENABLE_PREMIUM_LOOT_FILTER)
+			NEW_AFFECT_LOOTING_SYSTEM = 537,
+#endif
